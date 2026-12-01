@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.topness-msft/salonrunner-mcp",
+  "name": "io.github.ptopness/salonrunner-mcp",
   "description": "Self-hosted MCP to find, book, and cancel salon appointments via SalonRunner.",
   "version": "0.2.0",
   "repository": {
-    "url": "https://github.com/topness-msft/salonrunner-mcp",
+    "url": "https://github.com/ptopness/salonrunner-mcp",
     "source": "github"
   },
   "packages": [
